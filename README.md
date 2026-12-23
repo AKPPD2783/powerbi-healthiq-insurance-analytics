@@ -25,8 +25,6 @@ comparisons.
 - [Business Recommendations](#business-recommendations)
 - [Data Privacy](#data-privacy)
 - [Limitations](#limitations)
-- [Repository Structure](#repository-structure)
-- [How to Run](#how-to-run)
 - [Author](#author)
 
 
@@ -303,3 +301,56 @@ The synthetic generator deliberately incorporates a smoking-related price increm
 | Average prices increase across age groups | Reflects the age component of the generated pricing formula |
 | Changing the threshold from $25,000 to $20,000 increases qualifying records from 34 to 104 | Demonstrates threshold sensitivity |
 | Regional averages vary despite random assignment | Illustrates sampling variation and the importance of cautious interpretation |
+
+## Business Recommendations
+Based on the analytical demonstration, the following reporting practices are recommended:
+1. Monitor financial concentration.
+   Track both the percentage of qualifying records and their contribution to the combined insurance price.
+2. Review threshold sensitivity.
+   Evaluate how changes in financial thresholds affect the number of records selected for review.
+3. Compare population composition.
+   Examine age, BMI and other characteristics before interpreting differences between groups.
+4. Implement sample-size warnings.
+   Highlight population segments containing insufficient observations for meaningful comparisons.
+5. Expand the analytical dataset.
+   Incorporate appropriate historical information, coverage details, claims and benefit structures for future analysis.
+These recommendations concern analytical reporting and further investigation. They should not be presented as individual underwriting or medical recommendations.
+
+## Data Privacy
+> [!IMPORTANT]
+> This project uses 240 independently generated synthetic
+> healthcare insurance records. No original individual
+> healthcare records, names or source identifiers are included
+> in the public repository.
+>
+> All results are intended for educational and portfolio
+> demonstration purposes.
+
+## Limitations
+- The dataset is synthetic and does not represent an actual insured population.
+- Insurance prices have no specified payment period.
+- The dataset contains no historical pricing information.
+- Claims, medical expenditure and treatment records are unavailable.
+- Geographic regions are randomly generated.
+- Observed relationships reflect the assumptions of the synthetic generator.
+- Population comparisons cannot establish causation.
+
+## Author
+
+**Your Full Name**
+
+Data Analyst | Power BI Developer | Business Intelligence
+
+I enjoy transforming complex datasets into actionable business insights through data visualization, statistical analysis and interactive reporting.
+
+### Connect with me!!
+
+[LinkedIn](https://www.linkedin.com/in/andre-king-mfa-19b397104)
+
+[GitHub](https://github.com/AKPPD2783)
+
+[Email](mailto:dwayne10000@gmail.com)
+
+---
+
+If you found this project interesting, feel free to explore my other data analytics projects!
