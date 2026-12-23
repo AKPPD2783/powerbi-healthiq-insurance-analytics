@@ -21,7 +21,6 @@ comparisons.
 - [Data Modeling](#data-modeling)
 - [DAX Measures](#dax-measures)
 - [Dashboard Walkthrough](#dashboard-walkthrough)
-- [Interactive Features](#interactive-features)
 - [Key Findings](#key-findings)
 - [Business Recommendations](#business-recommendations)
 - [Data Privacy](#data-privacy)
@@ -250,4 +249,57 @@ The financial dashboard examines price concentration and distribution using desc
 
 <img width="1440" height="806" alt="Price Distribution" src="https://github.com/user-attachments/assets/b48c9d79-be8b-40b7-b244-229fd9f33b3d" />
 
+### Dashboard 5 — Geographic Intelligence
+This dashboard examines the distribution of synthetic insurance records and prices across four simulated US regions.
 
+Key features
+- Regional price comparisons
+- Regional population distribution
+- Price-band segmentation
+- Regional demographic summaries
+- Sample-size indicators
+| Region | Records | Average price |
+|---|---:|---:|
+| Midwest | 62 | $19,294 |
+| Northeast | 49 | $19,086 |
+| South | 71 | $19,881 |
+| West | 58 | $19,462 |
+
+<img width="1443" height="809" alt="Regional Analysis" src="https://github.com/user-attachments/assets/3ef71d63-3bcb-4604-b16d-f8c246f06850" />
+
+### Dashboard 6 — Population Comparison
+The Population Comparison dashboard enables users to independently define and compare two population groups using disconnected slicers and dynamic DAX measures.
+
+Users can independently filter each group using:
+- Smoking status
+- Age group
+- BMI group
+- Gender
+- Number of children
+- Region
+
+### Example Comparison
+| Metric | Group A — Smokers | Group B — Non-smokers |
+|---|---:|---:|
+| Records | 53 | 187 |
+| Average insurance price | $23,899.81 | $18,208.88 |
+| Median insurance price | $23,870 | $17,700 |
+
+### Comparison Metric
+| Comparison metric | Result |
+|---|---:|
+| Absolute price difference | $5,690.93 |
+| Relative price difference | 31.25% |
+
+The synthetic generator deliberately incorporates a smoking-related price increment, making this a demonstration of analytical functionality rather than evidence of real-world insurance pricing.
+
+<img width="1442" height="806" alt="Population Comparison" src="https://github.com/user-attachments/assets/be1ea5ee-d2a8-4c29-a7d3-150c1c0c8bf1" />
+
+## Key Findings
+| Finding | Analytical interpretation |
+|---|---|
+| 14.17% of records account for 20.31% of combined prices | Higher-priced records represent a disproportionate share of the total |
+| Mean insurance prices differ by $5,690.93 between smoking groups | Demonstrates the effect of the synthetic pricing assumptions and group composition |
+| Average prices increase across age groups | Reflects the age component of the generated pricing formula |
+| Changing the threshold from $25,000 to $20,000 increases qualifying records from 34 to 104 | Demonstrates threshold sensitivity |
+| Regional averages vary despite random assignment | Illustrates sampling variation and the importance of cautious interpretation |
