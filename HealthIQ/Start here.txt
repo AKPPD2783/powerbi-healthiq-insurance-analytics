@@ -1,0 +1,61 @@
+﻿HealthIQ | Healthcare insurance pricing and population analysis
+
+Open HealthIQ.pbit with a recent Microsoft Power BI Desktop and save as HealthIQ.pbix. The alternative editable source is in Power BI project.zip. Extract to a short path and open HealthIQ.pbip, then Refresh. Both use a fixed embedded snapshot. The original Excel workbook is excluded to keep names and cities out of the package.
+
+Navigate using tabs or Ctrl+click the page navigator in Desktop. Select a bar to filter other visuals or use the dropdowns. Clear selections with the slicer eraser.
+On Price Distribution select Cutoff USD. The default is $25,000 inclusive. Histogram bins are labelled by lower bound. On Population Comparison the two sets of six dropdowns act independently. A defaults to smokers and B to non-smokers. Choose Both for unrestricted smoking status. The price gap equals A minus B. The relative difference uses B as denominator. Empty groups have no price estimate. Groups can overlap.
+
+Checks • 46 records, combined $839,240, mean $18,244.35, median $17,595. At $25,000 the seven qualifying prices total $201,080. The initial groups have 11 and 35 records. The observed gap is $8,128.52. Treat groups under five with particular caution.
+
+The file supplies no billing period or claims history. These are recorded prices, not annual revenue. No causal or individual risk conclusions are supported. Sample IDs are shuffled row labels. The model retains individual characteristics, so review disclosure risk before public release.
+
+Regional assumptions • City names had no state information. Candidate pairs checked against https://github.com/kelvins/US-Cities-Database . These plausible matches cannot confirm the intended state. Examples include Portland OR, Arlington TX, Kansas City MO, Columbus OH, Jacksonville FL and Washington DC. The following independent list contains no personal fields or record keys.
+
+Albuquerque, NM — West
+Arlington, TX — South
+Atlanta, GA — South
+Austin, TX — South
+Baltimore, MD — South
+Boston, MA — Northeast
+Charlotte, NC — South
+Chicago, IL — Midwest
+Columbus, OH — Midwest
+Dallas, TX — South
+Denver, CO — West
+Detroit, MI — Midwest
+Fort Worth, TX — South
+Fresno, CA — West
+Houston, TX — South
+Indianapolis, IN — Midwest
+Jacksonville, FL — South
+Kansas City, MO — Midwest
+Las Vegas, NV — West
+Long Beach, CA — West
+Los Angeles, CA — West
+Louisville, KY — South
+Memphis, TN — South
+Mesa, AZ — West
+Miami, FL — South
+Milwaukee, WI — Midwest
+Nashville, TN — South
+New Orleans, LA — South
+New York, NY — Northeast
+Oakland, CA — West
+Oklahoma City, OK — South
+Philadelphia, PA — Northeast
+Phoenix, AZ — West
+Portland, OR — West
+Sacramento, CA — West
+San Antonio, TX — South
+San Diego, CA — West
+San Francisco, CA — West
+San Jose, CA — West
+Seattle, WA — West
+Tampa, FL — South
+Tucson, AZ — West
+Tulsa, OK — South
+Virginia Beach, VA — South
+Washington, DC — South
+Wichita, KS — Midwest
+
+Healthcare stock photo from Pexels, image 40568. https://www.pexels.com/photo/40568/ • https://www.pexels.com/license/

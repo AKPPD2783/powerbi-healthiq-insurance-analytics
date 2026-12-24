@@ -1,0 +1,16 @@
+{
+  "name": "HealthIQ",
+  "dataColors": [
+    "#008783",
+    "#7054BC",
+    "#229ADC",
+    "#F2A328",
+    "#DE5270",
+    "#3450AC",
+    "#F17D48",
+    "#238E9C"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#112944",
+  "tableAccent": "#1377AD"
+}
